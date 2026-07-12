@@ -1,0 +1,8 @@
+{
+  "name": "Dailyinsight",
+  "tagline": "Publish clear insights every day.",
+  "description": "Dailyinsight is a modern editorial blog for publishing timely stories, explainers, analysis, and curated updates.",
+  "url": "https://dailyinsight.vercel.app",
+  "author": "Dailyinsight Editorial",
+  "categories": ["News", "Technology", "Business", "Culture", "Events", "Opinion"]
+}
