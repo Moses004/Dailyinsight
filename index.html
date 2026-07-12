@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Dailyinsight tracks live stories, news, and events, then turns them into concise source-backed insights." />
+    <title>Dailyinsight — Live stories. Clear insights.</title>
+    <link rel="stylesheet" href="/src/styles.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <header class="hero">
+        <nav class="topbar" aria-label="Primary navigation">
+          <a class="brand" href="#top" aria-label="Dailyinsight home">
+            <span class="brand-mark">◉</span>
+            <span>Dailyinsight</span>
+          </a>
+          <div class="nav-links">
+            <a href="#feed">Live Feed</a>
+            <a href="#workflow">Workflow</a>
+            <a href="#admin">Admin</a>
+          </div>
+          <button class="ghost-button">🔔 Alerts</button>
+        </nav>
+
+        <section class="hero-grid" id="top">
+          <div class="hero-copy">
+            <span class="eyebrow">✦ AI-assisted live publishing</span>
+            <h1>Live stories. Clear insights. Published with confidence.</h1>
+            <p>Dailyinsight tracks trusted news, stories, and events as they unfold, then turns them into concise briefs, deeper explainers, and editor-ready updates.</p>
+            <div class="hero-actions">
+              <a class="primary-button" href="#feed">⚡ Explore live feed</a>
+              <a class="secondary-button" href="#workflow">See publishing flow</a>
+            </div>
+          </div>
+          <aside class="signal-card" aria-label="Dailyinsight signal summary">
+            <div class="signal-header"><span>🔥 Signal Room</span><strong>LIVE</strong></div>
+            <div class="signal-stat"><span>Sources tracked</span><b>128</b></div>
+            <div class="signal-stat"><span>Drafts generated today</span><b>42</b></div>
+            <div class="signal-stat"><span>Avg. confidence score</span><b>91%</b></div>
+          </aside>
+        </section>
+      </header>
+
+      <section class="category-strip" aria-label="News categories">
+        <button>Top Stories</button><button>World</button><button>Business</button><button>Technology</button><button>AI</button><button>Sports</button><button>Culture</button>
+      </section>
+
+      <section class="content-grid" id="feed">
+        <div class="feed-column">
+          <div class="section-heading"><span>🕒 Latest updates</span><button>⌕ Search stories</button></div>
+          <article class="story-card">
+            <div class="story-meta"><span class="pill">Developing</span><span>Technology</span><span>2 min ago</span></div>
+            <h2>New AI infrastructure wave reshapes startup launch plans</h2>
+            <p>Cloud providers and model companies are racing to bundle faster inference, safer tooling, and deploy-ready agent workflows for product teams.</p>
+            <div class="impact-box"><strong>Why it matters</strong><span>Founders can ship AI features faster, but cost control and governance will define who scales sustainably.</span></div>
+            <footer><span>🛡️ 92% confidence</span><button>🔖 Save</button></footer>
+          </article>
+          <article class="story-card">
+            <div class="story-meta"><span class="pill">Breaking</span><span>World</span><span>7 min ago</span></div>
+            <h2>Global leaders prepare emergency sessions after overnight market moves</h2>
+            <p>Policy teams are monitoring energy, shipping, and currency pressure while analysts watch for follow-on announcements.</p>
+            <div class="impact-box"><strong>Why it matters</strong><span>The next 24 hours could determine whether volatility remains contained or spreads into consumer prices.</span></div>
+            <footer><span>🛡️ 87% confidence</span><button>🔖 Save</button></footer>
+          </article>
+          <article class="story-card">
+            <div class="story-meta"><span class="pill">Live</span><span>Sports</span><span>14 min ago</span></div>
+            <h2>Championship weekend brings record streaming attention</h2>
+            <p>Broadcasters are experimenting with alternate feeds, real-time stats, and creator-led commentary during major events.</p>
+            <div class="impact-box"><strong>Why it matters</strong><span>Sports coverage is becoming more personalized, interactive, and platform-native.</span></div>
+            <footer><span>🛡️ 89% confidence</span><button>🔖 Save</button></footer>
+          </article>
+        </div>
+
+        <aside class="insight-panel">
+          <div class="panel-card"><h3>📈 Trending topics</h3><ol><li>AI agent safety</li><li>Energy market shifts</li><li>Streaming sports rights</li><li>Startup funding resets</li></ol></div>
+          <div class="panel-card newsletter-card"><h3>✉️ Daily briefing</h3><p>Get the most important stories and context in one concise email every morning.</p><form><input type="email" placeholder="you@example.com" aria-label="Email address" /><button type="submit">Join</button></form></div>
+        </aside>
+      </section>
+
+      <section class="workflow" id="workflow">
+        <div class="section-heading stacked"><span>🤖 AI editorial workflow</span><h2>Automation with human-grade guardrails.</h2></div>
+        <div class="workflow-grid">
+          <div class="workflow-step"><b>01</b><p>Monitor trusted feeds, APIs, and public sources.</p></div>
+          <div class="workflow-step"><b>02</b><p>Cluster duplicate reports into one developing story.</p></div>
+          <div class="workflow-step"><b>03</b><p>Draft a neutral brief with citations and context.</p></div>
+          <div class="workflow-step"><b>04</b><p>Score confidence, sensitivity, and source coverage.</p></div>
+          <div class="workflow-step"><b>05</b><p>Route risky topics to editors before publishing.</p></div>
+        </div>
+      </section>
+
+      <section class="admin-preview" id="admin">
+        <div><span class="eyebrow">✓ Editor control center</span><h2>Review, refine, and publish the stories that matter.</h2><p>Dailyinsight starts with a responsible approval queue so editors can verify sensitive topics before they go live.</p></div>
+        <div class="queue-card">
+          <div class="queue-row"><div><strong>Central bank signals cautious policy path</strong><span>Needs review</span></div><b>78%</b></div>
+          <div class="queue-row"><div><strong>Major product keynote begins in Berlin</strong><span>Ready to publish</span></div><b>94%</b></div>
+          <div class="queue-row"><div><strong>Severe weather alerts expand overnight</strong><span>Source check</span></div><b>83%</b></div>
+        </div>
+      </section>
+
+      <footer class="site-footer"><span>🌐 Dailyinsight</span><p>Source-backed AI drafts, editorial approval, and live updates for a faster modern newsroom.</p></footer>
+    </main>
+  </body>
+</html>
